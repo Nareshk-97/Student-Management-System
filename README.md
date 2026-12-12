@@ -2,7 +2,14 @@
 
 ### A Django-Based Web Application for Streamlined Student and Mentor Management
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11+-blue?logo=python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Django-5.2-green?logo=django](https://img.shields.io/badge/Django-5.2-green?logo=django)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Cloudinary-Image%20Storage-blue?logo=cloudinary](https://img.shields.io/badge/Cloudinary-Image%20Storage-blue?logo=cloudinary)" />   \<img src="[https://img.shields.io/badge/Status-Active-success](https://img.shields.io/badge/Status-Active-success)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Django-5.2-green?logo=django" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudinary-Image%20Storage-blue?logo=cloudinary" />
+  <img src="https://img.shields.io/badge/Status-Active-success" />
+</p>
 
 ---
 
@@ -231,8 +238,8 @@ Python Full Stack Developer | Aspiring Software Engineer
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<b>Designed and Developed with Python & Django ❤️\</b>
 &#x20; \<br>
 &#x20; If you find this project interesting, consider giving it a ⭐.
-\</p>
+</p>
