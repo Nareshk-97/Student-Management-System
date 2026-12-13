@@ -239,7 +239,7 @@ Python Full Stack Developer | Aspiring Software Engineer
 ---
 
 <p align="center">
-&#x20; \<b>Designed and Developed with Python & Django ❤️\</b>
-&#x20; \<br>
+&#x20; <b>Designed and Developed with Python & Django ❤️</b>
+&#x20; <br>
 &#x20; If you find this project interesting, consider giving it a ⭐.
 </p>
