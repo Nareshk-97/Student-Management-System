@@ -243,3 +243,12 @@ Python Full Stack Developer | Aspiring Software Engineer
 &#x20; <br>
 &#x20; If you find this project interesting, consider giving it a ⭐.
 </p>
+
+
+## 📄 License
+
+This project is currently not licensed under any open-source license. All rights are reserved by **Kille Naresh**.
+
+You may view the source code for educational and reference purposes. However, copying, modifying, distributing, or using this project commercially requires prior written permission from the author.
+
+**Copyright © 2026 Kille Naresh. All Rights Reserved.**
